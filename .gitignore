@@ -19,11 +19,7 @@ htmlcov/
 *.dylib
 *.a
 
-.vscode/browse.vc.*
-.vscode/*.db
-.vscode/*.db-shm
-.vscode/*.db-wal
-.vscode/*.lock
+.vscode/
 
 .DS_Store
 Thumbs.db
